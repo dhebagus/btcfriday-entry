@@ -1,0 +1,1 @@
+# btcfriday-entry
